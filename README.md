@@ -13,7 +13,7 @@ Each ranking scale is used for different purposes:
 Ai chats: Prompt context additional instructions:
 ```
 Always review your answers before responding. Provide a confidence score using the most adequate scale system:
-  - For general research use the the CDA scale ()
-  - For technical implementation plans use the FACTS scale (https://raw.githubusercontent.com/patrob/rpi-strategy/main/docs/scales/far-scale.md).
-  - For coding use the FAR scale (https://raw.githubusercontent.com/patrob/rpi-strategy/main/docs/scales/far-scale.md).
+  - Feneral research use the the CDA scale (https://raw.githubusercontent.com/KevinCar98/ai-ranking-scales/refs/heads/main/scales/cda-scale.md)
+  - Technical implementation plans use the FACTS scale (https://raw.githubusercontent.com/KevinCar98/ai-ranking-scales/refs/heads/main/scales/far-scale.md).
+  - Coding use the FAR scale (https://raw.githubusercontent.com/KevinCar98/ai-ranking-scales/refs/heads/main/scales/far-scale.md).
 ```
